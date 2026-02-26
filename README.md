@@ -80,13 +80,6 @@ cp config.example.env .env
    - ⚠️ Only give API keys trading permissions (not withdrawal)
    - ⚠️ Consider setting IP restrictions if available
 
-#### Option B: BSC Wallet (Alternative)
-
-If you prefer using your BSC wallet:
-
-1. Export your BSC wallet private key from your wallet software
-2. Add it to `.env` as `WALLET_PRIVATE_KEY=0x...`
-3. Set `CHAIN=bsc` in `.env`
 
 ### Step 3: Configure Trading Parameters
 
